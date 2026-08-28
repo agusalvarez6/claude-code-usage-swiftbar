@@ -8,7 +8,7 @@ PLUGIN="$ROOT/cc-usage.2m.js"
 chmod +x "$PLUGIN"
 
 # SwiftBar stores its plugin folder in its preferences.
-DIR="$(defaults read com.ambar.SwiftBar PluginDirectory 2>/dev/null || true)"
+DIR="$(defaults read com.ameba.SwiftBar PluginDirectory 2>/dev/null || true)"
 DIR="${DIR%/}" # Remove a trailing slash for the directory comparison.
 if [ -z "$DIR" ]; then
   echo "SwiftBar's plugin folder is not set." >&2
