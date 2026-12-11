@@ -61,6 +61,10 @@ rm "$(defaults read com.ambar.SwiftBar PluginDirectory)"/cc-usage.*m.js
 
 - The menu bar shows usage in green below 50%, yellow from 50% through 89%, and red
   at 90% or higher.
+- A second Claude account that the Orca app manages
+  appears as account B. The title then reads `A 11/60 · B 0/37`, each account's
+  5-hour and 7-day percent, and the menu shows one block per account. macOS asks
+  once to allow each account's Keychain item.
 - SwiftBar sends the 90% notification only when macOS grants permission in
   **System Settings > Notifications**.
 - After a failed request, the plugin shows the most recent successful result. It
